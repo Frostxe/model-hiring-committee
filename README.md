@@ -1,40 +1,40 @@
 # Model Hiring Committee
 
-### Что это такое
-Интерактивное веб-приложение для учебного класс-активити. Три реальные AI модели обрабатывают три письма на разных языках (русский, кыргызский, английский). Студенты оценивают результаты и голосуют за лучшую модель.
+### What is it?
+An interactive web application designed for a classroom activity. Three real AI models process three emails in different languages (Russian, Kyrgyz, and English). Students evaluate the results and vote for the best-performing model.
 
-### Что использовалось
-*   **React + Vite** — современный фронтенд фреймворк для быстрой разработки.
-*   **Groq API** — сервис для сверхбыстрого доступа к AI моделям.
-*   **Llama 3.1 8B, Llama 3.3 70B, Llama 4 Scout** — три актуальные модели, которые сравниваются в приложении.
-*   **LangChain концепции** — промпт-инжиниринг и методология сравнения ответов моделей.
+### Tech Stack
+*   **React + Vite** — A modern frontend framework for ultra-fast development.
+*   **Groq API** — A service providing lightning-fast access to state-of-the-art AI models.
+*   **Llama 3.1 8B, Llama 3.3 70B, Llama 4 Scout** — Three cutting-edge models compared within the application.
+*   **LangChain Concepts** — Utilizes prompt engineering and model comparison methodologies.
 
-### Как запустить локально
-1.  **Клонируй репозиторий:**
+### How to Run Locally
+1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/ВАШ_ЛОГИН/model-hiring-committee.git
+    git clone https://github.com/Frostxe/model-hiring-committee.git
     ```
-2.  **Установи зависимости:**
+2.  **Install dependencies:**
     ```bash
     npm install
     ```
-3.  **Получи API ключ:**
-    Зарегистрируйся на [console.groq.com](https://console.groq.com/) и создай бесплатный API ключ.
-4.  **Настрой переменные окружения:**
-    Создай в корне проекта файл `.env` и добавь туда:
+3.  **Get an API Key:**
+    Sign up at [console.groq.com](https://console.groq.com/) and create a free API key.
+4.  **Set up Environment Variables:**
+    Create a `.env` file in the root directory and add:
     ```env
-    VITE_GROQ_API_KEY=ваш_ключ_здесь
+    VITE_GROQ_API_KEY=your_api_key_here
     ```
-5.  **Запусти сервер:**
+5.  **Start the development server:**
     ```bash
     npm run dev
     ```
-6.  **Открой приложение:**
-    Перейди по адресу [http://localhost:5173](http://localhost:5173) в браузере.
+6.  **Open the app:**
+    Navigate to [http://localhost:5173](http://localhost:5173) in your browser.
 
-### Как это работает
-1.  **Запуск:** Нажми кнопку "ЗАПУСТИТЬ ВСЕ 3 МОДЕЛИ".
-2.  **Обработка:** Приложение отправляет каждое письмо в три разные модели через Groq API.
-3.  **Анонимность:** Модели перемешиваются случайно — студенты видят их только под именами Model A / B / C до самого конца.
-4.  **Оценка:** Студенты оценивают каждый ответ по 4 критериям (правильность определения языка, категории, срочности и язык самого ответа).
-5.  **Вердикт:** Финальный экран показывает итоговый счёт, после чего можно раскрыть реальные названия моделей и обсудить результаты.
+### How it Works
+1.  **Launch:** Click the "RUN ALL 3 MODELS" button.
+2.  **Processing:** The app sends each email to three different models simultaneously via the Groq API.
+3.  **Anonymity:** Models are shuffled randomly — students only see them labeled as Model A, B, or C until the final reveal.
+4.  **Evaluation:** Students rate each response based on 4 criteria: language detection, category accuracy, urgency detection, and the language of the response itself.
+5.  **Verdict:** The final screen displays the total score for each model, at which point the real names can be revealed for classroom discussion.
